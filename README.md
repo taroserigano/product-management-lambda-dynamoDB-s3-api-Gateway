@@ -3,6 +3,7 @@
 A full-stack serverless product management application built with AWS CDK, Lambda, DynamoDB, S3, and Next.js. This application allows users to create, view, and delete products with images.
 
 ![Architecture](https://img.shields.io/badge/AWS-CDK-orange) ![Next.js](https://img.shields.io/badge/Next.js-15.3.4-black) ![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue)
+<img width="1805" height="961" alt="image" src="https://github.com/user-attachments/assets/2ba0613d-2da9-4976-b695-0621e52d5dc0" />
 
 ## 📋 Table of Contents
 
